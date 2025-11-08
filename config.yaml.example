@@ -1,0 +1,15 @@
+site:
+  lat: 28.7041
+  lon: 77.1025
+fetch:
+  cadence_minutes: 60
+open_meteo:
+  enabled: true
+  base_url: "https://api.open-meteo.com/v1/forecast"
+model:
+  horizon_hours: 24
+  ngboost:
+    n_estimators: 200
+    learning_rate: 0.05
+storage:
+  dataset_csv: "data/dataset_combined.csv"

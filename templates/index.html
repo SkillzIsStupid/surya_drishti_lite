@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>SuryaDrishti Lite ☀️</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; background: #fafafa; }
+        h2 { color: #ff9900; }
+        input { padding: 6px; margin: 6px; border: 1px solid #ccc; border-radius: 6px; }
+        input[type=submit] { background: #ff9900; color: white; border: none; cursor: pointer; }
+        input[type=submit]:hover { background: #e68a00; }
+    </style>
+</head>
+<body>
+    <h2>☀️ SuryaDrishti Lite — 24h Solar Forecast</h2>
+    <form method="post" action="/predict">
+        <label>Latitude: </label>
+        <input type="text" name="lat" value="28.7041"><br>
+        <label>Longitude: </label>
+        <input type="text" name="lon" value="77.1025"><br>
+        <input type="submit" value="Predict 24h">
+    </form>
+</body>
+</html>

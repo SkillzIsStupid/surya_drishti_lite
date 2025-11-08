@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+pandas
+numpy
+requests
+pvlib
+scikit-learn
+ngboost
+joblib
+pyyaml
+jinja2
+python-multipart

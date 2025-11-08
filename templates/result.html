@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Forecast Result 🌤️</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; background: #fafafa; }
+        table { border-collapse: collapse; width: 100%; margin-top: 20px; }
+        th, td { border: 1px solid #ddd; padding: 8px; text-align: center; }
+        th { background-color: #ff9900; color: white; }
+        a { text-decoration: none; color: #ff9900; }
+    </style>
+    <!-- Plotly will auto-load from CDN -->
+    <script src="https://cdn.plot.ly/plotly-latest.min.js"></script>
+</head>
+<body>
+    <h2>🌤️ Solar Forecast for the Next 24 Hours</h2>
+    <p>Location: Latitude {{lat}}, Longitude {{lon}}</p>
+
+    <!-- 👇 This is where the Plotly chart goes -->
+    <div>{{ chart_html | safe }}</div>
+
+    <br>
+    {{ table_html | safe }}
+    <br><br>
+    <a href="/">⬅️ Back</a>
+</body>
+</html>
